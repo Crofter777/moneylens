@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  /* Light Mode Theme */
+  :root {
+    --background: 0 0% 100%; /* White */
+    --foreground: 224 71% 4%;
+
+    --card: 0 0% 98%; /* Almost White */
+    --card-foreground: 224 71% 4%;
+
+    --popover: 0 0% 100%; /* White */
+    --popover-foreground: 224 71% 4%;
+
+    /* Interactive pink from design.json buttons.primary.background #E54887 */
+    --primary: 336 78% 59%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96.1%; /* Light Gray */
+    --secondary-foreground: 222.2 47.4% 11.2%; /* Dark Blue */
+
+    --muted: 210 40% 96.1%; /* Light Gray */
+    --muted-foreground: 215.4 16.3% 46.9%; /* Gray */
+
+    --accent: 272 65% 58%; /* Vibrant purple for accents */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%; /* Red */
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 214.3 31.8% 91.4%; /* Light Gray Border */
+    --input: 214.3 31.8% 91.4%;
+    --ring: 336 78% 59%; /* Pink focus ring */
+
+    /* Charts (light) inspired by design.json */
+    --chart-1: 272 65% 58%; /* Purple */
+    --chart-2: 210 80% 56%; /* Blue */
+    --chart-3: 336 78% 59%; /* Pink */
+    --chart-4: 158 64% 45%; /* Green */
+    --chart-5: 24 94% 50%;  /* Orange */
+
+    --radius: 0.5rem;
+
+    /* Glassmorphism specific variables */
+    --glass-bg: 0 0% 100% / 0.1; /* Slightly opaque white */
+    --glass-border: 0 0% 0% / 0.2; /* Darker border for light mode */
+
+     /* Neon shadow variable */
+    --neon-glow: 0 0 15px hsl(var(--primary) / 0.6), 0 0 5px hsl(var(--primary) / 0.4);
+    --neon-text-glow: 0 0 8px hsl(var(--primary) / 0.7);
+
+    /* Sidebar Specific */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 224 71% 4%;
+    --sidebar-primary: 336 78% 59%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 272 65% 58%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 214.3 31.8% 91.4%;
+    --sidebar-ring: 336 78% 59%;
+  }
+
+  /* Dark Mode Theme */
+  .dark {
+    /* Page background per design.json page.background #121212 */
+    --background: 0 0% 7%; /* ~#121212 */
+    --foreground: 0 0% 100%;
+
+    --card: 240 3% 12%; /* ~#1C1C1E */
+    --card-foreground: 0 0% 100%;
+
+    --popover: 240 3% 12%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Interactive pink primary */
+    --primary: 336 78% 59%; /* #E54887 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 3% 18%; /* ~#2C2C2E */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 3% 18%;
+    --muted-foreground: 0 0% 70%; /* ~#B3B3B3 */
+
+    --accent: 272 65% 58%; /* Purple highlight */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 65% 52%; /* #D94C4C */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 3% 22%;
+    --input: 240 3% 22%;
+    --ring: 336 78% 59%; /* Pink ring */
+
+    /* Charts (dark) per design.json */
+    --chart-1: 272 65% 58%; /* Purple */
+    --chart-2: 210 80% 56%; /* Blue */
+    --chart-3: 336 78% 59%; /* Pink */
+    --chart-4: 158 64% 45%; /* Green */
+    --chart-5: 24 94% 50%;  /* Orange */
+
+     /* Glassmorphism specific variables */
+    --glass-bg: 224 71% 10% / 0.15; /* Slightly opaque dark blue */
+    --glass-border: 0 0% 100% / 0.2; /* White border for dark mode */
+
+    /* Neon shadow variable */
+    --neon-glow: 0 0 15px hsl(var(--primary) / 0.6), 0 0 5px hsl(var(--primary) / 0.4);
+    --neon-text-glow: 0 0 8px hsl(var(--primary) / 0.7);
+
+    /* Sidebar (dark) aligning to cards/background */
+    --sidebar-background: 240 3% 12%; /* #1C1C1E */
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 336 78% 59%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 272 65% 58%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 240 3% 22%;
+    --sidebar-ring: 336 78% 59%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground min-h-screen;
+    /* Subtle radial highlight in dark to add depth */
+    background-image: radial-gradient(1200px 600px at 10% -10%, hsl(var(--accent) / 0.15), transparent 60%), radial-gradient(800px 400px at 100% 0%, hsl(var(--primary) / 0.12), transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  /* Apply glass effect based on theme */
+  .glass-card {
+    @apply bg-[hsl(var(--glass-bg))] backdrop-blur-lg border border-[hsl(var(--glass-border))] shadow-lg;
+  }
+
+  /* Apply neon effects primarily in dark mode */
+  .dark .neon-shadow {
+    box-shadow: var(--neon-glow);
+  }
+  .dark .neon-shadow-sm {
+    box-shadow: 0 0 8px hsl(var(--primary) / 0.5), 0 0 3px hsl(var(--primary) / 0.3);
+  }
+  .dark .neon-text {
+    text-shadow: var(--neon-text-glow);
+  }
+  /* Optional: subtle glow for light mode primary elements */
+   .light .neon-shadow-sm {
+     box-shadow: 0 0 6px hsl(var(--primary) / 0.3);
+   }
+   .light .neon-text {
+     text-shadow: 0 0 5px hsl(var(--primary) / 0.4);
+   }
+}

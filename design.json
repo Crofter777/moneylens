@@ -1,0 +1,235 @@
+{
+  "designSystemProfile": {
+    "colors": {
+      "background": {
+        "primary": "#121212",
+        "secondary": "#1C1C1E",
+        "tertiary": "#2C2C2E"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#B3B3B3",
+        "tertiary": "#000000",
+        "interactive": "#E54887",
+        "positive": "#34A853",
+        "negative": "#D94C4C",
+        "transactionPositive": "#2DCB73",
+        "transactionNegative": "#E84343"
+      },
+      "gradients": {
+        "primaryCard": "linear-gradient(105deg, #5C67D9 0%, #D95B9D 100%)",
+        "progressCircle": "linear-gradient(180deg, #A074E8 0%, #8A56D3 100%)"
+      },
+      "buttons": {
+        "primary": {
+          "background": "#E54887",
+          "text": "#FFFFFF"
+        }
+      },
+      "icons": {
+        "primary": "#FFFFFF",
+        "secondary": "#B3B3B3",
+        "container": "#2C2C2E"
+      },
+      "charts": {
+        "barDefault": "#3E3E42",
+        "barActive": "#8A56D3",
+        "axis": "#B3B3B3"
+      },
+      "utility": {
+        "progressTrack": "#3D3B5A",
+        "popupBackground": "#FFFFFF",
+        "popupShadow": "0px 4px 12px rgba(0, 0, 0, 0.2)"
+      }
+    },
+    "typography": {
+      "heading1": {
+        "fontFamily": "System-UI, sans-serif",
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "color": "#FFFFFF"
+      },
+      "cardTitle": {
+        "fontFamily": "System-UI, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "color": "#B3B3B3"
+      },
+      "dataFigureLarge": {
+        "fontFamily": "System-UI, sans-serif",
+        "fontSize": "28px",
+        "fontWeight": "600",
+        "color": "#FFFFFF"
+      },
+      "dataFigureMedium": {
+        "fontFamily": "System-UI, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "#FFFFFF"
+      },
+      "body": {
+        "fontFamily": "System-UI, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "color": "#FFFFFF"
+      },
+      "bodySecondary": {
+        "fontFamily": "System-UI, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "color": "#B3B3B3"
+      },
+      "buttonText": {
+        "fontFamily": "System-UI, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#FFFFFF"
+      },
+      "linkText": {
+        "fontFamily": "System-UI, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "color": "#E54887"
+      }
+    },
+    "effects": {
+      "borderRadius": {
+        "standard": "16px",
+        "medium": "12px",
+        "circular": "50%"
+      },
+      "shadows": {
+        "softGlow": "0px 8px 24px rgba(0, 0, 0, 0.15)",
+        "popup": "0px 4px 12px rgba(0, 0, 0, 0.2)"
+      }
+    },
+    "components": {
+      "page": {
+        "background": "#121212"
+      },
+      "cards": {
+        "default": {
+          "background": "#1C1C1E",
+          "borderRadius": "16px",
+          "padding": "24px",
+          "title": {
+            "color": "#B3B3B3"
+          },
+          "content": {
+            "color": "#FFFFFF"
+          }
+        },
+        "highlight": {
+          "background": "linear-gradient(105deg, #5C67D9 0%, #D95B9D 100%)",
+          "borderRadius": "16px",
+          "padding": "24px",
+          "note": "This card has a subtle noise/grain texture overlay.",
+          "content": {
+            "color": "#FFFFFF"
+          }
+        },
+        "DO_NOT": [
+          "Do not apply gradients to default cards.",
+          "Do not use solid color backgrounds on the highlight card."
+        ]
+      },
+      "buttons": {
+        "primary": {
+          "background": "#E54887",
+          "color": "#FFFFFF",
+          "borderRadius": "20px",
+          "padding": "10px 20px"
+        },
+        "iconAction": {
+          "background": "#1C1C1E",
+          "borderRadius": "50%",
+          "width": "56px",
+          "height": "56px",
+          "icon": {
+            "color": "#FFFFFF"
+          },
+          "text": {
+            "color": "#FFFFFF"
+          }
+        },
+        "iconAdd": {
+          "background": "#E54887",
+          "borderRadius": "50%",
+          "width": "32px",
+          "height": "32px",
+          "icon": {
+            "color": "#FFFFFF"
+          }
+        },
+        "DO_NOT": [
+          "Do not put gradients on buttons.",
+          "Do not use secondary text colors on primary button backgrounds."
+        ]
+      },
+      "icons": {
+        "navigation": {
+          "fill": "#B3B3B3",
+          "background": "none"
+        },
+        "transaction": {
+          "containerBackground": "#000000 or brand color (e.g., Netflix)",
+          "borderRadius": "50%"
+        },
+        "cashbackCategory": {
+          "containerBackground": "#2C2C2E",
+          "borderRadius": "50%",
+          "iconFill": "#B3B3B3"
+        },
+        "DO_NOT": [
+          "Do not apply shadows directly to icons, only to their containers.",
+          "Do not use interactive colors for static navigation icons."
+        ]
+      },
+      "dataVisualization": {
+        "progressBar": {
+          "trackColor": "#3D3B5A",
+          "fillGradient": "linear-gradient(180deg, #A074E8 0%, #8A56D3 100%)",
+          "trackBorderRadius": "50px",
+          "fillBorderRadius": "50px"
+        },
+        "barChart": {
+          "defaultBarColor": "#3E3E42",
+          "highlightBarColor": "#8A56D3",
+          "axisLabelColor": "#B3B3B3",
+          "popup": {
+            "background": "#FFFFFF",
+            "color": "#000000",
+            "borderRadius": "8px",
+            "shadow": "0px 4px 12px rgba(0, 0, 0, 0.2)"
+          }
+        }
+      },
+      "lists": {
+        "transactionItem": {
+          "padding": "16px 0",
+          "separator": "none",
+          "iconContainer": {
+            "size": "40px",
+            "borderRadius": "50%"
+          },
+          "primaryTextColor": "#FFFFFF",
+          "secondaryTextColor": "#B3B3B3",
+          "amount": {
+            "positiveColor": "#2DCB73",
+            "negativeColor": "#E84343"
+          }
+        }
+      },
+      "navigation": {
+        "active": {
+          "color": "#FFFFFF",
+          "fontWeight": "600"
+        },
+        "inactive": {
+          "color": "#B3B3B3",
+          "fontWeight": "400"
+        }
+      }
+    }
+  }
+}
